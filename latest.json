@@ -1,8 +1,8 @@
 {
- "code": 22,
- "name": "0.9.0",
- "notes": "Memory you approve, instructions per to-do list, calendar entries you book with a tap, steps you can add by hand.",
- "file": "assistant-22.apk",
+ "code": 23,
+ "name": "0.9.1",
+ "notes": "To-do rows line up from the top: checkbox and Today sit beside the title, steps follow below.",
+ "file": "assistant-23.apk",
  "size": 37021705,
- "sha256": "6099c372ff7c5e5fc8ee6430997fa825d828dbc808f29b93fe1e99bc346606d1"
+ "sha256": "dfc924aef24d7826050fb5dd0d8e5b0d9a87f30384fbeabd4b30cb0afdb7b25a"
 }
