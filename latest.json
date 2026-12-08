@@ -1,8 +1,8 @@
 {
- "code": 19,
- "name": "0.7.0",
- "notes": "Daily brief: switch it on in Settings.",
- "file": "assistant-19.apk",
- "size": 36874249,
- "sha256": "adcb6cea140e27c1303da135556dfb07aae2c599be2a709c0441ffc7f05ecdb2"
+ "code": 21,
+ "name": "0.8.0",
+ "notes": "One thing at a time: Now card, steps, smarter brief, lunch and evening check-ins.",
+ "file": "assistant-21.apk",
+ "size": 36923401,
+ "sha256": "abf237d3fc8068202ef5717aa1242456608b367eb81bd07544ff35d8bcf4bdef"
 }
