@@ -1,8 +1,8 @@
 {
- "code": 23,
- "name": "0.9.1",
- "notes": "To-do rows line up from the top: checkbox and Today sit beside the title, steps follow below.",
- "file": "assistant-23.apk",
- "size": 37021705,
- "sha256": "dfc924aef24d7826050fb5dd0d8e5b0d9a87f30384fbeabd4b30cb0afdb7b25a"
+ "code": 24,
+ "name": "0.10.0",
+ "notes": "Chat, To-do and Settings are now tabs at the bottom. To-dos can have a due date.",
+ "file": "assistant-24.apk",
+ "size": 37038089,
+ "sha256": "197e5b7da64a598839a6c375518081773be9f7da4358543974ee920c409856fd"
 }
