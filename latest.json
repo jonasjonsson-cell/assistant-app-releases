@@ -1,8 +1,8 @@
 {
- "code": 18,
- "name": "0.6.1",
- "notes": "First version delivered through the Update button.",
- "file": "assistant-18.apk",
- "size": 35970044,
- "sha256": "a35a8cbb666ccfef4c5f034645048d085ed29d97ce04799c9a97edbde06b996e"
+ "code": 19,
+ "name": "0.7.0",
+ "notes": "Daily brief: switch it on in Settings.",
+ "file": "assistant-19.apk",
+ "size": 36874249,
+ "sha256": "adcb6cea140e27c1303da135556dfb07aae2c599be2a709c0441ffc7f05ecdb2"
 }
