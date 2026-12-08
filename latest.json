@@ -1,8 +1,8 @@
 {
- "code": 25,
- "name": "0.10.1",
- "notes": "A thin, quiet strip at the top. Send on an empty box asks what needs your attention. The brief mentions due dates.",
- "file": "assistant-25.apk",
- "size": 37038085,
- "sha256": "b8aa556ac2f81f8e8dc4684a5bfd048b5fb21f516d0c8ad62646b9c8ba9cdde9"
+ "code": 26,
+ "name": "0.11.0",
+ "notes": "App lock, a home-screen button for new to-dos, undo for the assistant's to-do changes, one-tap answers to a brief.",
+ "file": "assistant-26.apk",
+ "size": 37058429,
+ "sha256": "66a9f3b46c8e75a9dc4208345918cbe26a93142386ba51d4b01529ea2ecc8292"
 }
