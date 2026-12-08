@@ -1,8 +1,8 @@
 {
- "code": 26,
- "name": "0.11.0",
- "notes": "App lock, a home-screen button for new to-dos, undo for the assistant's to-do changes, one-tap answers to a brief.",
- "file": "assistant-26.apk",
- "size": 37058429,
- "sha256": "66a9f3b46c8e75a9dc4208345918cbe26a93142386ba51d4b01529ea2ecc8292"
+ "code": 27,
+ "name": "0.12.0",
+ "notes": "Swedish, calmer to-do list with editing, reminders, repeats and search, focus timer, and a test list inside the app.",
+ "file": "assistant-27.apk",
+ "size": 37370021,
+ "sha256": "c0ce72e6654b8f6a1c5c93cf6f2fbe88721c0d1e3d2401d38a7bbc23b9e6d4e6"
 }
