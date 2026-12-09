@@ -1,8 +1,8 @@
 {
- "code": 27,
- "name": "0.12.0",
- "notes": "Swedish, calmer to-do list with editing, reminders, repeats and search, focus timer, and a test list inside the app.",
- "file": "assistant-27.apk",
- "size": 37370021,
- "sha256": "c0ce72e6654b8f6a1c5c93cf6f2fbe88721c0d1e3d2401d38a7bbc23b9e6d4e6"
+  "code": 28,
+  "name": "0.13.0",
+  "notes": "Tighter Settings, icons for edit, share and search, reminders through the chat, focus timer easier to find.",
+  "file": "assistant-28.apk",
+  "size": 37468325,
+  "sha256": "26f21a9aed4d423581816e6033329181a5b366af7e5dd49156e511ea25583732"
 }
