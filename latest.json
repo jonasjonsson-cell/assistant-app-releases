@@ -1,8 +1,8 @@
 {
-  "code": 28,
-  "name": "0.13.0",
-  "notes": "Tighter Settings, icons for edit, share and search, reminders through the chat, focus timer easier to find.",
-  "file": "assistant-28.apk",
-  "size": 37468325,
-  "sha256": "26f21a9aed4d423581816e6033329181a5b366af7e5dd49156e511ea25583732"
+  "code": 29,
+  "name": "0.15.0",
+  "notes": "New focus timer, switches per account, mails that need a reply, today's meetings, backup, chats through notifications, snooze.",
+  "file": "assistant-29.apk",
+  "size": 37894901,
+  "sha256": "73f1baf6f778075e62fbb80b2be76f537fba1502858ddd5ba659e0b7c6a7fd76"
 }
