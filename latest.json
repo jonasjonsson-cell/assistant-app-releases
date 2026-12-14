@@ -1,8 +1,8 @@
 {
-  "code": 29,
-  "name": "0.15.0",
-  "notes": "New focus timer, switches per account, mails that need a reply, today's meetings, backup, chats through notifications, snooze.",
-  "file": "assistant-29.apk",
-  "size": 37894901,
-  "sha256": "73f1baf6f778075e62fbb80b2be76f537fba1502858ddd5ba659e0b7c6a7fd76"
+  "code": 31,
+  "name": "1.0.0",
+  "notes": "New home: one thing at a time, the day in a tab, the assistant's own suggestions, drafts to approve, and Talk with your voice.",
+  "file": "assistant-31.apk",
+  "size": 38304597,
+  "sha256": "3a459d97399f5f71b037ca582c179514fa8fbf848b684b2271bca7a1ad4c07a3"
 }
