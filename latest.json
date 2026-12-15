@@ -1,8 +1,8 @@
 {
-  "code": 31,
-  "name": "1.0.0",
-  "notes": "New home: one thing at a time, the day in a tab, the assistant's own suggestions, drafts to approve, and Talk with your voice.",
-  "file": "assistant-31.apk",
-  "size": 38304597,
-  "sha256": "3a459d97399f5f71b037ca582c179514fa8fbf848b684b2271bca7a1ad4c07a3"
+  "code": 32,
+  "name": "1.0.1",
+  "notes": "Read aloud says why when it cannot speak, with a Test the voice button. Choose the timer's length, and a thicker ring shows the time left.",
+  "file": "assistant-32.apk",
+  "size": 38370133,
+  "sha256": "390d53b3cd580d77ea5a688618bfd41ba61eb6204ad5b1a348c0546db32fe7dc"
 }
