@@ -1,8 +1,8 @@
 {
-  "code": 32,
-  "name": "1.0.1",
-  "notes": "Read aloud says why when it cannot speak, with a Test the voice button. Choose the timer's length, and a thicker ring shows the time left.",
-  "file": "assistant-32.apk",
-  "size": 38370133,
-  "sha256": "390d53b3cd580d77ea5a688618bfd41ba61eb6204ad5b1a348c0546db32fe7dc"
+  "code": 33,
+  "name": "1.0.2",
+  "notes": "Things to approve show up in Talk. Drag round the ring to change the timer. More answers to a mail on the home screen.",
+  "file": "assistant-33.apk",
+  "size": 38468437,
+  "sha256": "c603a9288d552ec182cca131145f9302142ce1ee4e2eed23e19d4c4d4aeaba25"
 }
