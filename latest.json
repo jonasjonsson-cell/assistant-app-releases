@@ -1,8 +1,8 @@
 {
-  "code": 33,
-  "name": "1.0.2",
-  "notes": "Things to approve show up in Talk. Drag round the ring to change the timer. More answers to a mail on the home screen.",
-  "file": "assistant-33.apk",
-  "size": 38468437,
-  "sha256": "c603a9288d552ec182cca131145f9302142ce1ee4e2eed23e19d4c4d4aeaba25"
+  "code": 34,
+  "name": "1.0.3",
+  "notes": "Talk shows the text first and waits for a tap before saving. Swipe to the list and the calendar. Quiet nudges as notifications, a Talk tile, first small step, and the ring in seconds.",
+  "file": "assistant-34.apk",
+  "size": 38731821,
+  "sha256": "9be2043bc59de7f2e04f5eaeebc8ae7e5c16f0e8a823026376136e6f0669ace9"
 }
