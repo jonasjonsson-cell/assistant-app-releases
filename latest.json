@@ -1,8 +1,8 @@
 {
-  "code": 34,
-  "name": "1.0.3",
-  "notes": "Talk shows the text first and waits for a tap before saving. Swipe to the list and the calendar. Quiet nudges as notifications, a Talk tile, first small step, and the ring in seconds.",
-  "file": "assistant-34.apk",
-  "size": 38731821,
-  "sha256": "9be2043bc59de7f2e04f5eaeebc8ae7e5c16f0e8a823026376136e6f0669ace9"
+  "code": 35,
+  "name": "1.0.4",
+  "notes": "Talk listens through pauses until you tap Done. Corrections change the waiting card. Work on a to-do straight from the list, notes on to-dos, real suggestions on the home and in the Day sheet.",
+  "file": "assistant-35.apk",
+  "size": 38928425,
+  "sha256": "67a0cbbbaccb5a881608c2676e79655819f4c9b0fbca4c984b22c8d1b91d8bf3"
 }
