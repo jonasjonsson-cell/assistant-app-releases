@@ -1,8 +1,8 @@
 {
-  "code": 35,
-  "name": "1.0.4",
-  "notes": "Talk listens through pauses until you tap Done. Corrections change the waiting card. Work on a to-do straight from the list, notes on to-dos, real suggestions on the home and in the Day sheet.",
-  "file": "assistant-35.apk",
-  "size": 38928425,
-  "sha256": "67a0cbbbaccb5a881608c2676e79655819f4c9b0fbca4c984b22c8d1b91d8bf3"
+ "code": 36,
+ "name": "2.0.0",
+ "notes": "Ny start: Bordet. Svep till samtalet och listan, ett skrivfält, ringen som timer, ett kort i taget, påminnelser med Om 1 timme.",
+ "file": "assistant-36.apk",
+ "size": 38928425,
+ "sha256": "37c13b1491ea745fc00cadbb34acfee816d6532cac6bfbf5c39542503680614c"
 }
