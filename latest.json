@@ -1,8 +1,8 @@
 {
- "code": 36,
- "name": "2.0.0",
- "notes": "Ny start: Bordet. Svep till samtalet och listan, ett skrivfält, ringen som timer, ett kort i taget, påminnelser med Om 1 timme.",
- "file": "assistant-36.apk",
- "size": 38928425,
- "sha256": "37c13b1491ea745fc00cadbb34acfee816d6532cac6bfbf5c39542503680614c"
+ "code": 37,
+ "name": "2.1.0",
+ "notes": "Ett fält för skriva och prata, ny färg och mörkt läge, inställningar i sidor, ändra bokade möten, parkera tanken, widget med ringen.",
+ "file": "assistant-37.apk",
+ "size": 39161313,
+ "sha256": "c1c125fd5edf2bf3ef0e3751751543c7a6c16acd59b062cd31447997834ed801"
 }
